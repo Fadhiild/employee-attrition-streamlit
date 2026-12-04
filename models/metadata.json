@@ -1,0 +1,49 @@
+{
+    "models": {
+        "SVM RBF": {
+            "threshold": 0.16
+        },
+        "Random Forest": {
+            "threshold": 0.18
+        }
+    },
+    "sklearn_version": "1.6.1",
+    "pandas_version": "2.2.3",
+    "features": [
+        "Age",
+        "BusinessTravel",
+        "DailyRate",
+        "Department",
+        "DistanceFromHome",
+        "Education",
+        "EducationField",
+        "EnvironmentSatisfaction",
+        "Gender",
+        "HourlyRate",
+        "JobInvolvement",
+        "JobLevel",
+        "JobRole",
+        "JobSatisfaction",
+        "MaritalStatus",
+        "MonthlyIncome",
+        "MonthlyRate",
+        "NumCompaniesWorked",
+        "OverTime",
+        "PercentSalaryHike",
+        "PerformanceRating",
+        "RelationshipSatisfaction",
+        "StockOptionLevel",
+        "TotalWorkingYears",
+        "TrainingTimesLastYear",
+        "WorkLifeBalance",
+        "YearsAtCompany",
+        "YearsInCurrentRole",
+        "YearsSinceLastPromotion",
+        "YearsWithCurrManager"
+    ],
+    "target": "Attrition",
+    "class_mapping": {
+        "No": 0,
+        "Yes": 1
+    }
+}
